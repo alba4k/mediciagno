@@ -189,7 +189,6 @@ dd { margin: 0; }
 .access p { flex: 1 1 14rem; margin: 0; }
 .access img { width: 44px; height: 44px; }
 
-.jump { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin: 0; }
 .ambulance {
   display: flex;
   gap: 1.25rem;
@@ -210,6 +209,7 @@ dd { margin: 0; }
 
 .site-footer { padding-block: 2rem; font-size: .9375rem; color: var(--muted); background: var(--tint); }
 .site-footer p { max-width: 70ch; margin: 0 0 .5rem; }
+.site-footer p + p { font-size: .875rem; }
 
 @media (min-width: 44rem) {
   .doctors, .columns { grid-template-columns: 1fr 1fr; gap: 2.5rem 4rem; }
