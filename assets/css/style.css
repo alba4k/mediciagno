@@ -208,7 +208,7 @@ dd { margin: 0; }
 .phone { flex: none; padding-block: .35rem; font-weight: 600; font-variant-numeric: tabular-nums; }
 
 .site-footer { padding-block: 2rem; font-size: .9375rem; color: var(--muted); background: var(--tint); }
-.site-footer p { max-width: 70ch; margin: 0 0 .5rem; }
+.site-footer p { margin: 0 0 .5rem; }
 .site-footer p + p { font-size: .875rem; }
 
 @media (min-width: 44rem) {
