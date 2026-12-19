@@ -180,6 +180,7 @@ dd { margin: 0; }
 .person img, .profile > img { width: 128px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; }
 .with-aside { display: flex; flex-wrap: wrap; gap: 2rem 4rem; align-items: center; justify-content: space-between; }
 .staff { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.25rem 2.5rem; flex: 1 1 20rem; }
+.staff strong { color: var(--accent); }
 
 .profile, .place { display: grid; gap: 1.5rem 3rem; justify-content: start; align-items: start; }
 .place > img { border-radius: 6px; }
@@ -200,6 +201,7 @@ dd { margin: 0; }
   text-decoration: none;
 }
 .ambulance:hover { color: #fff; background: var(--fill-hover); }
+.ambulance img { flex: none; width: 72px; margin-left: auto; border-radius: 6px; }
 .ambulance strong { font-size: 3rem; line-height: 1; }
 .groups { display: grid; gap: 2rem 4rem; margin-top: 2rem; }
 .numbers li { display: flex; gap: 1rem; align-items: center; justify-content: space-between; min-height: 3.25rem; padding-block: .5rem; border-bottom: 1px solid var(--line); }
@@ -247,6 +249,7 @@ dd { margin: 0; }
   .languages { grid-column: 1 / -1; justify-self: end; gap: 0; margin-right: -.4rem; }
   .menu-button { padding: .4rem .75rem; }
   .ambulance { gap: 1rem; padding: 1rem; }
+  .ambulance img { width: 56px; }
   .ambulance strong { font-size: 2.5rem; }
   table { font-size: .9375rem; }
   th, td { padding-right: .5rem; }
